@@ -1,6 +1,6 @@
 cask "badiapps" do
-  version "1.1"
-  sha256 "f6aa74ef4529f8789563fcc86350f0b0d0fac0e285e95f3bed87d03bb03cedf5"
+  version "1.2"
+  sha256 "3550c33008da25b9afdf0aa7dff02499148bd283529b28313d74be83d631a9b5"
 
   url "https://badiapps.com/BadiApps-#{version}.dmg"
   name "BadiApps"

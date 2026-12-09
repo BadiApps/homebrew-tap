@@ -5,7 +5,7 @@
 # BadiApps
 
 **Five small superpowers for your Mac.**
-Cut & paste in Finder, peek inside folders and archives, snap windows into your own layouts,
+Cut & paste in Finder, see inside folders, ZIP, DMG, ISO, RAR, 7z, tar and PKG files with Quick Look, snap windows into your own layouts,
 find your pointer in a flash and keep the Dock out of the way. All in one lightweight menu-bar app.
 
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://badiapps.com)
@@ -65,7 +65,7 @@ Cut files with <kbd>⌘</kbd> <kbd>X</kbd> and move them with <kbd>⌘</kbd> <kb
 Select a folder and press <kbd>Space</kbd> to see what's inside in Quick Look, without opening it.
 
 - List or grid view, sizes and dates
-- Look inside **ZIP, DMG, ISO, RAR, 7z, tar and PKG** files without extracting or mounting
+- Look inside **ZIP, DMG, ISO, RAR, 7z, tar and PKG** files without extracting or mounting ([full list](#archive-and-disk-image-preview))
 - Path bar with one-click copy
 
 </td>
@@ -108,6 +108,28 @@ The Dock stays visible and slides away the moment a window touches it, then come
 </tr>
 </table>
 
+### Archive and disk image preview
+
+**Yes, BadiApps itself does this.** Select an archive or disk image in Finder and press <kbd>Space</kbd>: BadiApps' Folder Preview lists every file and folder inside, with sizes and dates. Nothing is extracted and no disk image is mounted.
+
+| Format | File types | Shown without |
+|---|---|---|
+| ZIP | `.zip` | extracting |
+| Disk image | `.dmg` | mounting |
+| ISO | `.iso` | mounting |
+| RAR | `.rar` (RAR 4 and 5) | extracting |
+| 7-Zip | `.7z` | extracting |
+| tar | `.tar`, `.tar.gz` / `.tgz`, `.tar.bz2`, `.tar.xz` | extracting |
+| Compressed file | `.gz`, `.bz2`, `.xz` | extracting |
+| Installer package | `.pkg` | installing |
+
+- Available in **BadiApps 1.3.1 and later** (ZIP, DMG and ISO since 1.3).
+- Each format can be turned off in Settings › Folder Preview; macOS then shows its standard preview for that type.
+- Encrypted and APFS-formatted DMG files are not supported yet.
+- *Super Preview Plus*, our Mac App Store app, has the same Folder Preview. **BadiApps includes it**, along with window tiling, cut & paste, Pointer Locator and Smart Dock, so you don't need both.
+
+<br>
+
 <h3 align="center">Pointer Locator</h3>
 <p align="center"><img src="assets/pointer-locator.gif" width="640" alt="Pointer Locator effects around the mouse pointer"></p>
 
@@ -146,7 +168,7 @@ Questions, ideas or a lost license key? Write to **[info@badiapps.com](mailto:in
 
 - **Pencere yerleşimi:** Ekranı kendi şablonlarınızla bölgelere ayırın, pencereyi sürükleyin veya kısayola basın, yerine otursun. Snap Assistant, pencere boşluğu, akıllı boyutlama.
 - **Finder'da kes-yapıştır:** <kbd>⌘</kbd> <kbd>X</kbd> ile kesin, <kbd>⌘</kbd> <kbd>V</kbd> ile taşıyın; tıpkı Windows'taki gibi.
-- **Klasör ön izleme:** Klasörü seçip <kbd>Space</kbd>'e basın, içini açmadan görün. ZIP, DMG, ISO, RAR, 7z, tar ve PKG dosyalarının içi de görünür.
+- **Klasör ön izleme:** Klasörü seçip <kbd>Space</kbd>'e basın, içini açmadan görün. ZIP, DMG, ISO, RAR, 7z, tar ve PKG dosyalarının içi de açmadan ve bağlamadan (mount) görünür. Bu özellik BadiApps'in kendisinde var (1.3.1 ve sonrası); Super Preview Plus'taki klasör ön izleme BadiApps'e dahildir.
 - **İşaretçiyi bul:** <kbd>Control</kbd>'e iki kez dokunun, 9 efektten biri işaretçinin yerini göstersin.
 - **Akıllı Dock:** Dock görünür kalır, bir pencere değince kayıp gider.
 

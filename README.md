@@ -93,10 +93,8 @@ The Dock stays visible and slides away the moment a window touches it, then come
 
 ## See it in action
 
-<h3 align="center">Window Tiling</h3>
 <p align="center"><img src="assets/tiling.gif" width="760" alt="Dragging a window into a zone with Snap Assistant"></p>
 
-<h3 align="center">Cut & Paste in Finder</h3>
 <p align="center"><img src="assets/cut-paste.gif" width="760" alt="Cutting and pasting files in Finder with Command-X and Command-V"></p>
 
 <h3 align="center">Folder Preview</h3>
@@ -113,7 +111,6 @@ The Dock stays visible and slides away the moment a window touches it, then come
 <h3 align="center">Pointer Locator</h3>
 <p align="center"><img src="assets/pointer-locator.gif" width="640" alt="Pointer Locator effects around the mouse pointer"></p>
 
-<h3 align="center">Smart Dock</h3>
 <p align="center"><img src="assets/smart-dock.gif" width="760" alt="The Dock slides away when a window touches it"></p>
 
 <br>

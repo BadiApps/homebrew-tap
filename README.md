@@ -5,7 +5,7 @@
 # BadiApps
 
 **Five small superpowers for your Mac.**
-Cut & paste in Finder, peek inside folders and archives, snap windows into your own layouts,<br>
+Cut & paste in Finder, peek inside folders and archives, snap windows into your own layouts,
 find your pointer in a flash and keep the Dock out of the way. All in one lightweight menu-bar app.
 
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://badiapps.com)
